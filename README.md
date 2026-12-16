@@ -1,4 +1,4 @@
-<a href="https://rupeshkofficial.github.io"><img src="assets/banner.png" width="100%" alt="Rupesh Kumar, software developer in trading systems"></a>
+<a href="https://rupeshkofficial.github.io"><img src="assets/banner.webp" width="100%" alt="Rupesh Kumar, software developer in trading systems"></a>
 
 I'm a software developer in Hyderabad. I keep high-frequency trading systems running, and turn their data into tools people can use. Outside work I build and ship complete web apps.
 
